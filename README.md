@@ -1,7 +1,11 @@
 <h1 align="center">Hi 👋, I'm fatih</h1>
-<h3 align="center">A passionate frontend developer from Türkiye</h3>
+<h3 align="center">herkese selamlar ben muhammed fatih gelecegin yazılımcısı</h3>
 
 <p align="left"> <a href="https://twitter.com/" target="blank"><img src="https://img.shields.io/twitter/follow/?logo=twitter&style=for-the-badge" alt="" /></a> </p>
+
+- 🔭 araba-oyunu.html [araba oyunu](http://muhammedfatih.com/araba/araba-oyunu.html)
+
+- 👯 yazılımcı olmak **yazılımcılık kursu**
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
