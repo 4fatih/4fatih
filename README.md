@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm fatih</h1>
-<h3 align="center">herkese selamlar ben muhammed fatih gelecegin yazılımcısı.  merhaba ben Muhammmed Fatih Yazıkcı 11 yaşındayım yazılım la ilgileniyorum </h3>
+<h3 align="center">herkese selamlar ben muhammed fatih gelecegin yazılımcısı.  merhaba ben Muhammmed Fatih Yazıcı 11 yaşındayım yazılım la ilgileniyorum </h3>
 
 - 🔭 araba-oyunu.html [araba oyunu](http://muhammedfatih.com/araba/araba-oyunu.html)
 
